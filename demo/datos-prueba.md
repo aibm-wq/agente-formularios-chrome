@@ -1,0 +1,12 @@
+# Datos de prueba (ficticios) para la demo
+- Razón social: Ferretería Los Andes Demo, LLC
+- Número de identificación fiscal: 99-1234567
+- Número de licencia actual: LIC-204871
+- Dirección del local: 1200 Calle Principal, Local 4
+- Ciudad: Ciudad Demo
+- Actividad principal: Comercio minorista
+- Año declarado: 2026
+- Ventas brutas del año (US$): 248,500.00
+- Número de empleados: 7
+- Número de sedes: 1
+- Firmante: Laura Pérez · Gerente general · laura@ejemplo.com

@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Renovación anual de licencia comercial (DEMO)</title>
+<style>
+:root{--ink:#1d2433;--mut:#5b6476;--line:#d8dde6;--acc:#1f4e8c;--bg:#f4f6f9}
+*{box-sizing:border-box}body{margin:0;font:15px/1.5 system-ui,Segoe UI,Arial,sans-serif;color:var(--ink);background:var(--bg)}
+.demo{background:#fff4d6;color:#7a5a00;text-align:center;padding:6px;font-size:13px;font-weight:600}
+header{background:var(--acc);color:#fff;padding:18px 28px}header h1{margin:0;font-size:20px}header p{margin:2px 0 0;opacity:.85;font-size:13px}
+main{max-width:760px;margin:24px auto;background:#fff;border:1px solid var(--line);border-radius:8px;padding:28px}
+fieldset{border:none;border-top:1px solid var(--line);margin:0 0 18px;padding:16px 0 0}legend{font-weight:700;padding-right:8px;color:var(--acc)}
+.g{display:grid;grid-template-columns:1fr 1fr;gap:14px 18px}.f{display:flex;flex-direction:column}.full{grid-column:1/-1}
+label{font-size:13px;color:var(--mut);margin-bottom:4px}input,select,textarea{font:inherit;padding:9px 10px;border:1px solid var(--line);border-radius:6px}
+input:focus,select:focus{outline:2px solid #9bb8e0}.chk{display:flex;gap:10px;align-items:flex-start;font-size:14px}
+.steps{display:flex;gap:8px;margin-bottom:20px;font-size:12px;color:var(--mut)}.steps b{color:var(--acc)}
+button{background:var(--acc);color:#fff;border:0;border-radius:6px;padding:11px 22px;font:600 15px system-ui;cursor:pointer}
+#ok{display:none;background:#e6f4ea;border:1px solid #9fd3ad;color:#1e6b34;padding:14px;border-radius:6px;margin-top:16px}
+</style></head><body>
+<div class="demo">FORMULARIO DE DEMOSTRACIÓN · Datos ficticios · No es un portal oficial</div>
+<header><h1>Renovación anual de licencia comercial</h1><p>Portal de prueba para la demo del agente</p></header>
+<main>
+<div class="steps"><span><b>1</b> Empresa</span>›<span><b>2</b> Ventas del año</span>›<span><b>3</b> Firma</span></div>
+<form id="f" onsubmit="event.preventDefault();document.getElementById('ok').style.display='block'">
+<fieldset><legend>1. Datos de la empresa</legend><div class="g">
+<div class="f full"><label for="razon">Razón social</label><input id="razon" name="razon" required></div>
+<div class="f"><label for="idfiscal">Número de identificación fiscal</label><input id="idfiscal" name="idfiscal" placeholder="00-0000000" required></div>
+<div class="f"><label for="licencia">Número de licencia actual</label><input id="licencia" name="licencia" placeholder="LIC-000000" required></div>
+<div class="f full"><label for="direccion">Dirección del local</label><input id="direccion" name="direccion" required></div>
+<div class="f"><label for="ciudad">Ciudad</label><input id="ciudad" name="ciudad" required></div>
+<div class="f"><label for="actividad">Actividad principal</label><select id="actividad" name="actividad" required><option value="">Seleccione…</option><option>Comercio minorista</option><option>Comercio al por mayor</option><option>Servicios profesionales</option><option>Manufactura</option><option>Restaurantes y alimentos</option></select></div>
+</div></fieldset>
+<fieldset><legend>2. Ventas del año</legend><div class="g">
+<div class="f"><label for="anio">Año declarado</label><select id="anio" name="anio" required><option value="">Seleccione…</option><option>2025</option><option>2026</option></select></div>
+<div class="f"><label for="ventas">Ventas brutas del año (US$)</label><input id="ventas" name="ventas" inputmode="decimal" required></div>
+<div class="f"><label for="empleados">Número de empleados</label><input id="empleados" name="empleados" type="number" min="0" required></div>
+<div class="f"><label for="sedes">Número de sedes</label><input id="sedes" name="sedes" type="number" min="1" required></div>
+</div></fieldset>
+<fieldset><legend>3. Firma</legend><div class="g">
+<div class="f"><label for="firmante">Nombre del firmante</label><input id="firmante" name="firmante" required></div>
+<div class="f"><label for="cargo">Cargo</label><input id="cargo" name="cargo" required></div>
+<div class="f"><label for="correo">Correo de contacto</label><input id="correo" name="correo" type="email" required></div>
+<div class="f"><label for="fecha">Fecha</label><input id="fecha" name="fecha" type="date" required></div>
+<div class="full chk"><input id="certifico" name="certifico" type="checkbox" required><label for="certifico" style="margin:0;color:var(--ink)">Certifico que la información es correcta y completa.</label></div>
+</div></fieldset>
+<button type="submit">Enviar renovación</button>
+<div id="ok">Renovación enviada (demostración). En la vida real, este botón lo presiona una persona después de revisar.</div>
+</form></main></body></html>
